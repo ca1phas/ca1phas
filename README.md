@@ -4,7 +4,7 @@ casimirchiong@gmail.com | +60-19 616 8280 | [www.linkedin.com/in/casimir-chiong]
 
 ## Professional Summary
 
-Aspiring Full-Stack AI Engineer with a 3.9892 CGPA in Applied Mathematics with Computing. Specialized in bridging the gap between complex engineering and end-user value through end-to-end agentic application development. Currently shipping a production agentic AI product at Budding Voice while delivering low-code enterprise solutions as an Implementation Engineer at Nocoly. Strong technical foundation in full-stack frameworks, combined with award-winning public speaking skills.
+Aspiring Full-Stack AI Engineer with a 3.9892 CGPA in Applied Mathematics with Computing. Specialized in bridging the gap between complex engineering and end-user value through end-to-end agentic application development. Currently delivering low-code enterprise solutions as an Implementation Engineer at Nocoly, after developing a production-ready agentic AI product at Budding Voice. Strong technical foundation in full-stack frameworks, combined with award-winning public speaking skills.
 
 ## Education
 
@@ -22,9 +22,9 @@ Aspiring Full-Stack AI Engineer with a 3.9892 CGPA in Applied Mathematics with C
 * **Prepare product demos, use cases, and solution scenarios** for partner and customer engagements.
 * **Work with APIs, databases, and integrations** to extend platform capabilities when required.
 
-**Budding Voice** | Apr 2025 – Present | Selangor, Malaysia · Part-time
+**Budding Voice** | Apr 2025 – Nov 2026 | Selangor, Malaysia · Part-time
 
-* **AI Product Engineer** (Jul 2026 – Present, Hybrid) — Building a production-ready Agentic Communication Coach Assistant that automatically produces accurate evaluation reports and tracks student progress. *Next.js, Tailwind CSS, Vercel; GCP (Cloud Run Services, Cloud Run Jobs, Cloud Scheduler); Cloudflare R2; Supabase (Postgres, pgvector, Auth); LangGraph; Vercel AI SDK.*
+* **AI Product Engineer** (Jul 2026 – Nov 2026, Hybrid) — Developed a production-ready Agentic Communication Coach Assistant that automatically produces accurate evaluation reports and tracks student progress. *Next.js, Tailwind CSS, Vercel; GCP (Cloud Run Services, Cloud Run Jobs, Cloud Scheduler); Cloudflare R2; Supabase (Postgres, pgvector, Auth); LangGraph; Vercel AI SDK.*
 * **Centre Manager** (Sep 2026 – Oct 2026, On-site) — Owned all monthly evaluations across the centre’s classes, individual class reports, and lead coaches; organized the term showcase in collaboration with centre management.
 * **Lead Coach** (Aug 2026 – Nov 2026, On-site) — Promoted from Assistant Coach after one month. Managed Assistant Coaches, class materials, and monthly student evaluations for Saturday’s classes, serving students aged 4–12 with diverse needs.
 * **Public Speaking Facilitator** (Apr 2025 – Jun 2026, On-site) — Assisted the Lead Coach in creating and implementing educational activities, evaluating students’ public speaking progress, and supporting children aged 5–11 with diverse needs.
@@ -46,7 +46,7 @@ Aspiring Full-Stack AI Engineer with a 3.9892 CGPA in Applied Mathematics with C
 * **Prevented schema hallucinations** by implementing a deterministic TypeScript guardrail outside the LLM boundary that rejects any skill lacking traceable document evidence, enforcing strict structured output schemas (Zod validations) across all agent boundaries.
 * **Engineered a live market alignment engine** utilizing Gemini 3.5 Flash integrated with Google Search Grounding to fetch real-time skill requirements from the web, ensuring roadmaps reflect active hiring trends.
 
-**Agentic Communication Coach Assistant ([Budding Voice](https://www.linkedin.com/company/budding-voice/) Internal Pilot)** | Jun 2026 – Present
+**Agentic Communication Coach Assistant ([Budding Voice](https://www.linkedin.com/company/budding-voice/) Internal Pilot)** | Jun 2026 – Nov 2026
 
 * **Stack**: Next.js, Tailwind CSS, Vercel (hosting); GCP Cloud Run Services, Cloud Run Jobs, and Cloud Scheduler; Cloudflare R2 (storage); Supabase (Postgres, pgvector vector database, Auth); LangGraph (orchestration); Vercel AI SDK (frontend chat).
 * **Spearheaded Domain-Driven Design and stakeholder alignment** for a B2B AI coaching SaaS, securing approval for a 6-month phased internal pilot (H2 2026).
