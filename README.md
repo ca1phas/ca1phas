@@ -4,7 +4,7 @@ casimirchiong@gmail.com | +60-19 616 8280 | [www.linkedin.com/in/casimir-chiong]
 
 ## Professional Summary
 
-Aspiring Full-Stack AI Engineer with a 3.9892 CGPA in Applied Mathematics with Computing. Specialized in bridging the gap between complex engineering and end-user value through end-to-end agentic application development. Currently delivering low-code enterprise solutions as an Implementation Engineer at Nocoly, after developing a production-ready agentic AI product at Budding Voice. Strong technical foundation in full-stack frameworks, combined with award-winning public speaking skills.
+Aspiring Full-Stack AI Engineer with a 3.9892 CGPA in Applied Mathematics with Computing. Specialized in bridging the gap between complex engineering and end-user value through end-to-end agentic application development. Currently delivering low-code enterprise solutions as an Implementation Engineer at Nocoly, after building and deploying an AI assessment platform now used by Budding Voice’s coaches. Strong technical foundation in full-stack frameworks, combined with award-winning public speaking skills.
 
 ## Education
 
@@ -24,7 +24,7 @@ Aspiring Full-Stack AI Engineer with a 3.9892 CGPA in Applied Mathematics with C
 
 **Budding Voice** | Apr 2025 – Nov 2026 | Selangor, Malaysia · Part-time
 
-* **AI Product Engineer** (Jul 2026 – Nov 2026, Hybrid) — Developed a production-ready Agentic Communication Coach Assistant that automatically produces accurate evaluation reports and tracks student progress. *Next.js, Tailwind CSS, Vercel; GCP (Cloud Run Services, Cloud Run Jobs, Cloud Scheduler); Cloudflare R2; Supabase (Postgres, pgvector, Auth); LangGraph; Vercel AI SDK.*
+* **AI Product Engineer** (Jul 2026 – Nov 2026, Hybrid) — Built and deployed the AI assessment platform the company’s coaches use to turn after-class voice memos and notes into student evaluations and monthly parent reports. *Next.js, TypeScript, Supabase, Cloudflare R2, Gemini, AWS Lambda, Terraform.*
 * **Centre Manager** (Sep 2026 – Oct 2026, On-site) — Owned all monthly evaluations across the centre’s classes, individual class reports, and lead coaches; organized the term showcase in collaboration with centre management.
 * **Lead Coach** (Aug 2026 – Nov 2026, On-site) — Promoted from Assistant Coach after one month. Managed Assistant Coaches, class materials, and monthly student evaluations for Saturday’s classes, serving students aged 4–12 with diverse needs.
 * **Public Speaking Facilitator** (Apr 2025 – Jun 2026, On-site) — Assisted the Lead Coach in creating and implementing educational activities, evaluating students’ public speaking progress, and supporting children aged 5–11 with diverse needs.
@@ -46,14 +46,14 @@ Aspiring Full-Stack AI Engineer with a 3.9892 CGPA in Applied Mathematics with C
 * **Prevented schema hallucinations** by implementing a deterministic TypeScript guardrail outside the LLM boundary that rejects any skill lacking traceable document evidence, enforcing strict structured output schemas (Zod validations) across all agent boundaries.
 * **Engineered a live market alignment engine** utilizing Gemini 3.5 Flash integrated with Google Search Grounding to fetch real-time skill requirements from the web, ensuring roadmaps reflect active hiring trends.
 
-**Agentic Communication Coach Assistant ([Budding Voice](https://www.linkedin.com/company/budding-voice/) Internal Pilot)** | Jun 2026 – Nov 2026
+**Agentic Communication Coach Assistant (Final Year Project, deployed at [Budding Voice](https://www.linkedin.com/company/budding-voice/))** | Jun 2026 – Dec 2026
 
-* **Stack**: Next.js, Tailwind CSS, Vercel (hosting); GCP Cloud Run Services, Cloud Run Jobs, and Cloud Scheduler; Cloudflare R2 (storage); Supabase (Postgres, pgvector vector database, Auth); LangGraph (orchestration); Vercel AI SDK (frontend chat).
-* **Spearheaded Domain-Driven Design and stakeholder alignment** for a B2B AI coaching SaaS, securing approval for a 6-month phased internal pilot (H2 2026).
-* **Designed a hybrid PostgreSQL schema** utilizing pgvector with HNSW indexing alongside an entity_edges table, architected to support future GraphRAG traversals to support any future migration to a dedicated graph database while simplifying the current architecture.
-* **Built a multi-agent backend**, mapping out LangGraph state transitions to ingest multimodal inputs (audio/video chunks, unstructured memos) and evaluate them against standard Toastmasters rubrics.
-* **Forecasted token economics** to ensure, with high likelihood, that operation costs will be under RM1.20/student/month.
-* **Drafted the production evaluation strategy**, integrating DeepEval, RAGAS, and LangSmith into the deployment roadmap (H1 2027) to programmatically monitor hallucination rates and context precision once live.
+* **Stack**: Next.js 16, React 19, TypeScript, Tailwind CSS 4 (Vercel); Supabase (Postgres with row-level security, Auth); Cloudflare R2; Gemini Batch and Files APIs; AWS Lambda with Terraform; Playwright and GitHub Actions; Python (pandas, statsmodels, SciPy) for evaluation.
+* **Built and deployed an AI assessment platform** that turns coaches’ after-class voice memos and notes into per-student evaluations and compiles them into monthly parent reports (PDF/DOCX), in use for Budding Voice’s 59 students.
+* **Reduced coaches’ administrative burden**: all 7 coaches rated their workload lower with the app than before it (exact one-sided Wilcoxon signed-rank test, p = 0.0078), at a projected RM0.52 per student per month against a RM3 budget.
+* **Validated output quality claim by claim**: 872 statements from 31 held-out debriefs and 57 monthly reports were graded by an LLM-as-a-judge corrected by human review, with attribution, precision and recall each above 0.90 at the lower confidence bound.
+* **Exposed a weak benchmark in video-based rubric scoring**: the scorer met all three criteria against a consensus from 391 ballots by 21 expert judges (semantic precision 0.9284), yet a constant baseline that never watches the video matched it on agreement, showing that agreement with a low-variance consensus cannot certify ability (linear mixed models, cluster bootstrap).
+* **Engineered for children’s data**: every permission enforced by Postgres row-level security with SQL tests across 60 migrations, recordings served only through short-lived presigned URLs, and a batch worker on AWS Lambda every 15 minutes, deployed with Terraform and gated by end-to-end tests in CI.
 
 [**Preventative Nutritional Vision Tracker (Innovate For Impact Hackathon at UTAR)**](https://github.com/ca1phas/preventative-nutritional-vision-tracker) | Mar 2026
 
