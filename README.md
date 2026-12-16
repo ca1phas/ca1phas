@@ -4,7 +4,7 @@ casimirchiong@gmail.com | +60-19 616 8280 | [www.linkedin.com/in/casimir-chiong]
 
 ## Professional Summary
 
-Aspiring Full-Stack AI Engineer with a 3.9892 CGPA in Applied Mathematics with Computing. Specialized in bridging the gap between complex engineering and end-user value through end-to-end agentic application development. Currently delivering low-code enterprise solutions as an Implementation Engineer at Nocoly, after building and deploying an AI assessment platform now used by Budding Voice’s coaches. Strong technical foundation in full-stack frameworks, combined with award-winning public speaking skills.
+Full-Stack AI Engineer with a 3.9892 CGPA in Applied Mathematics with Computing. Specialized in bridging the gap between complex engineering and end-user value through end-to-end agentic application development. Currently delivering low-code enterprise solutions as an Implementation Engineer at Nocoly, after building and deploying an AI assessment platform now used by Budding Voice’s coaches. Strong technical foundation in full-stack frameworks, combined with award-winning public speaking skills.
 
 ## Education
 
@@ -74,6 +74,6 @@ Aspiring Full-Stack AI Engineer with a 3.9892 CGPA in Applied Mathematics with C
 * **Nocoly HAP Level-II** (Aug 2026) – Assessed on requirement analysis and process mapping, application design and planning, complex application development, and troubleshooting and optimization.
 * **Nocoly HAP Level-I** (Aug 2026) – Built a working application from scratch based on a given business process and functional requirements using Nocoly's routing tools.
 * **Nocoly HAP Starter Level** (Aug 2026) – Assessed on Nocoly's worksheets, views, workflows, reports, custom pages, roles, and external portals.
-* [Generative AI for Software Development](https://www.google.com/search?q=https%3A%2F%2Fwww.coursera.org%2Faccount%2Faccomplishments%2Fprofessional-cert%2Fcertificate%2FGCRHRE0F8MJ2) & [Machine Learning](https://www.google.com/search?q=https%3A%2F%2Fwww.coursera.org%2Faccount%2Faccomplishments%2Fspecialization%2Fcertificate%2F6HHHELIICH9C) (DeepLearning.AI).
-* [Learn SQL Basics for Data Science](https://www.google.com/search?q=https%3A%2F%2Fwww.coursera.org%2Faccount%2Faccomplishments%2Fspecialization%2Fcertificate%2FZC0VQCH02I7U) (UC Davis).
-* [Microsoft Data Visualization](https://www.google.com/search?q=https%3A%2F%2Fwww.coursera.org%2Faccount%2Faccomplishments%2Fprofessional-cert%2Fcertificate%2FDMSLE00T1SXK) (Microsoft).
+* [Generative AI for Software Development](https://www.coursera.org/account/accomplishments/professional-cert/certificate/GCRHRE0F8MJ2) & [Machine Learning](https://www.coursera.org/account/accomplishments/specialization/certificate/6HHHELIICH9C) (DeepLearning.AI).
+* [Learn SQL Basics for Data Science](https://www.coursera.org/account/accomplishments/specialization/certificate/ZC0VQCH02I7U) (UC Davis).
+* [Microsoft Data Visualization](https://www.coursera.org/account/accomplishments/professional-cert/certificate/DMSLE00T1SXK) (Microsoft).
